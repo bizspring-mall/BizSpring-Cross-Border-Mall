@@ -61,12 +61,12 @@
 ## <font style="color:rgb(64, 72, 91);">系统展示</font>
 ![](cb-shop.png)
 
-# 体验地址
-| 系统 | H5二维码 | APP下载 | H5 URL | PC URL |
-| --- | --- | --- | --- | --- |
-| 商城 | ![输入图片说明](shop-h5.png) | ![输入图片说明](shop-apk.png) | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| 商家 | ![输入图片说明](business-h5.png) | ![输入图片说明](business-apk.png) | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/# |
-| 管理 | https://cross-border.bizspring.cn |  |  https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+# 体验地址(跨境b2b2c)
+| 系统 |  H5 URL | PC URL |
+| --- |  --- | --- |
+| 商城 |  https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| 商家 |  https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/# |
+| 管理 |  https://cross-border.bizspring.cn/manager/ | https://cross-border.bizspring.cn/manager/ |
 
 
 ### 开源文档
@@ -313,12 +313,12 @@ bizspring_i18n/
 ## <font style="color:rgb(64, 72, 91);">系统展示</font>
 ![](cb-shop2.png)
 
-# 试用体验
-| 系统 | H5二维码 | APP下载 | H5 URL | PC URL |
-| --- | --- | --- | --- | --- |
-| 商城 | ![输入图片说明](shop-h5.png) | ![输入图片说明](shop-apk.png) | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| 商家 | ![输入图片说明](business-h5.png) | ![输入图片说明](business-apk.png) | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/# |
-| 管理 | https://cross-border.bizspring.cn |  |  https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+# 试用体验(跨境b2b2c)
+| 系统 |  H5 URL | PC URL |
+| --- |  --- | --- |
+| 商城 |  https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| 商家 |  https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/# |
+| 管理 |  https://cross-border.bizspring.cn/manager/ | https://cross-border.bizspring.cn/manager/ |
 
 
 # 实施及售后
